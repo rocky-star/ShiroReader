@@ -7,13 +7,20 @@ visual layout and content editing, and structured EPUB authoring.
 
 **Project**:
 A single book digitalization effort saved on disk, containing its
-source **Pages**, preserved **OCR Runs**, manual edits, and
+**Source Images**, **Pages**, preserved **OCR Runs**, manual edits, and
 **Book Structure**.
 _Avoid_: Document, workspace, job
 
+**Source Image**:
+An immutable ingested image within a **Project** (imported from a raster
+file or PDF page) that backs one **Page** or a split two-page spread.
+_Avoid_: Raw scan, input file, sheet, scan
+
 **Page**:
-A single source page image within a **Project**, paired with its
-layout **Regions**, **Reading Order**, and **OCR Run** history.
+A single logical book page within a **Project**, derived from a
+**Source Image** (full or split half) with its non-destructive
+preparation transforms, layout **Regions**, **Reading Order**, and
+**OCR Run** history.
 _Avoid_: Sheet, scan, frame
 
 **OCR Run**:
