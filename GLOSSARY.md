@@ -29,6 +29,18 @@ An immutable record of a single OCR invocation for a **Page** or
 separately from manual edits.
 _Avoid_: OCR job, OCR pass, OCR snapshot
 
+**OCR Profile**:
+A named, user-configured OCR engine setup binding a provider adapter to
+an endpoint, model or tier, credential reference, and execution options,
+selectable as a **Project** default or per-**Region**-type override.
+_Avoid_: Provider config, engine preset, API account
+
+**OCR Batch**:
+A durable, resumable multi-**Page** submission orchestrated against an
+**OCR Profile**, tracking per-unit remote progress and producing
+immutable **OCR Runs** as submission units complete.
+_Avoid_: OCR job, queue job, bulk task
+
 **Region**:
 An editable bounding-box unit on a **Page** that carries a semantic
 type, editable content, and optional position in **Reading Order**.
